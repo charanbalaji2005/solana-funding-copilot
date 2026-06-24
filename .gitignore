@@ -1,0 +1,23 @@
+# Environment variables (contains secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases and persistence
+*.db
+memory/memory.db
+
+# Logs and histories
+logs/
+.cli_history
+
+# OS files
+.DS_Store
+Thumbs.db
